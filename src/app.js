@@ -24,6 +24,10 @@ res.status(200).json(notes)
 
 })
 
+// if you want get secific note then you can use index of the array to get that specific note.
+
+
+
 
 
 module.exports = app; // export the app object so that it can be used in other files, such as server.js
