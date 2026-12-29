@@ -19,10 +19,13 @@ app.post('/notes', (req, res) => {
 });
 
 
-app.get('/notes', (req, res) => {  
-res.status(200).json(notes)
+app.get('/notes/:index', (req, res) => {  
+    const index = req.params.index
+res.status(200).json(notes[index]);  // this will return the specific note based on the index provided in the request parameters.
 
 })
+
+
 
 // if you want get secific note then you can use index of the array to get that specific note.
 
