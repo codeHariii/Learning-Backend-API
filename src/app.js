@@ -25,6 +25,9 @@ res.status(200).json(notes[index]);  // this will return the specific note based
 
 })
 
+app.get('/notes', (req, res) => {  
+    res.status(200).json(notes); // this will return all the notes stored in the notes array.
+});
 
 
 app.delete('/notes/:index', (req, res) => {  //  delete the specific note based on the index provided in the request parameters.
