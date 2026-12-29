@@ -19,7 +19,7 @@ app.post('/notes', (req, res) => {
 });
 
 
-get ('/notes', (req, res) => {  
+app.get('/notes', (req, res) => {  
 res.status(200).json(notes)
 
 })
