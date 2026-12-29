@@ -38,9 +38,15 @@ app.delete('/notes/:index', (req, res) => {  //  delete the specific note based 
     res.status(200).json({ message: 'Note deleted successfully' });
 })
 
+app.patch('/notes/:index', (req, res) => {  //  update the specific note based on the index provided in the request parameters.
+    const index = req.params.index;
+   const description = req.body.description;
+   
+   notes[index].description = description; // this will update the specific note based on the index provided in the request parameters.
 
-// if you want get secific note then you can use index of the array to get that specific note.
-
+   res.status(200).json({ message: 'Note updated successfully' });
+})  
+  
 
 
 
