@@ -27,6 +27,15 @@ res.status(200).json(notes[index]);  // this will return the specific note based
 
 
 
+app.delete('/notes/:index', (req, res) => {  //  delete the specific note based on the index provided in the request parameters.
+    const index = req.params.index;
+    
+    delete notes[index]; // this will delete the specific note based on the index provided in the request parameters.
+
+    res.status(200).json({ message: 'Note deleted successfully' });
+})
+
+
 // if you want get secific note then you can use index of the array to get that specific note.
 
 
