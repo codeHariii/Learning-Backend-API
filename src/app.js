@@ -10,7 +10,7 @@ app.use(express.json());
 
 app.post('/notes', (req, res) => {
 
-     req.body 
+   notes.push(req.body);         // this will push the data into the notes array.
 
      console.log(req.body);
 
